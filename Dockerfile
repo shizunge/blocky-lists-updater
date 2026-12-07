@@ -1,6 +1,6 @@
 FROM joseluisq/static-web-server:2.44.3 AS static-web-server
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 LABEL org.opencontainers.image.title=blocky-list-updater
 LABEL org.opencontainers.image.description="Download and watch source lists for blocky DNS."
